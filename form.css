@@ -1,0 +1,97 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+.modal-overlay {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Dark semi-transparent background */
+    z-index: 1000; /* Ensure it's on top of everything */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.popup-content {
+    background: black;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    max-width: 650px; /* Limit the popup size */
+    width: 90%;
+    position: relative; /* For positioning the close button */
+}
+/* .hidden {
+    display: none;
+} */
+.progress-bar{
+    width: 70%;
+    background-color: gray;
+    height: 24px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    margin-left: 90px;
+}
+.progress{
+    width: 28%;
+    height: 100%;
+    background-color: #E6F27D;
+    border-radius: 20px;
+    /* animation: progress-animation 2s linear infinite; */
+}
+form {
+    background-color: black;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    height: 400px;
+    margin: auto;
+   color: white;
+}
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+    font-size: 1.2em;
+}
+button {
+    margin-top: 10px;
+    width: 100%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #E6F27D;
+    color: Black;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2em;
+}
+button:hover {
+    background-color: #C4E277;
+}
+.text{
+    color: white;
+    text-align: center;
+    font-weight: 800;
+}
+i{
+    color: black;
+    /* margin-left: 10px; */
+}

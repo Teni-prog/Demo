@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Demo Form</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="form.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div>
+     <div style="text-align: center; margin-top: 50px;">
+        <button id="open-popup-btn" style="padding: 15px 30px; font-size: 1.2em;">
+            Click to Open Demo Form
+        </button>
+    </div>
+
+    <div id="modal-overlay" class="modal-overlay ">
+        
+        <div class="popup-content">
+        <div>
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+        <div>
+        <h1 class="text">
+        Get Instant Access To The Demo </h1>
+        </div>
+        <form action="/submit" method="post" class="form1">
+            
+            <input type="text" placeholder=" Name"
+            place id="name" name="name" required>
+            <br>
+           
+            <input type="email"placeholder="Email" id="email" name="email" required><br>
+           
+            <input type="tel" id="phone" placeholder="Phone Number" name="phone" required><br>
+           
+            <input type="text" placeholder="Company Name"
+            place id="Companyname" name="Companyname" required><br>
+           <!-- <div class="check"> -->
+            <button type="submit"class = "button" >
+                Watch The Demo
+            <i class="fa fa-play" aria-hidden="true"></i>
+            </button> 
+           <!-- </div> -->
+        </form>
+    </div>
+    </div>
+    </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
